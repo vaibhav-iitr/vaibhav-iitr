@@ -8,11 +8,11 @@ What this account is for: things I build to test the new boundary of what a prod
 
 ### Current work
 
-- **Agent OS** — the multi-agent system I run my professional life through. Engineering staff, content team, executive assistant, decision radar, research engine. Publishing later this year.
+- **[Agent OS](https://github.com/vaibhav-iitr/agent-os)** — the multi-agent system I run my professional life through. Engineering staff, content team, executive assistant, decision radar, research engine. Published May 2026. Runtime layer (Slack listener + on-demand dispatch) ships June 2026.
 - **[Resume Lens](https://resumelens-olive.vercel.app)** — a four-reader resume analyser. Built end to end in a single session. Source in this account.
 - **AI for PMs — One Day at a Time** — daily series for product leaders learning to work AI-natively. [pmstories.substack.com](https://pmstories.substack.com)
 - **Trust Debt** — book in progress on how product organisations accumulate structural trust failures through small, pragmatic decisions.
-- **The Integrity Brief** — second publication on fraud, identity and marketplace integrity. Launching from theintegritybrief.com.
+- **The Integrity Brief** — second publication on fraud, identity and marketplace integrity. Live at [theintegritybrief.substack.com](https://theintegritybrief.substack.com).
 
 ### Elsewhere
 
